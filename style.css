@@ -1,0 +1,166 @@
+#heading{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: gold;
+    font-size: 24px;
+    text-decoration: underline ;
+    text-shadow:3px 3px 7px black;
+}
+#heading2{
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+    font-size: 22px;
+    text-decoration: underline;
+    text-shadow:3px 3px 7px greenyellow;
+}
+body{
+    background-image: url('DJI_0221_0.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#head3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color: aliceblue;
+}
+#para1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 19px;
+    color: azure;
+}
+#found{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 21px;
+    color: antiquewhite;
+    text-decoration: solid;
+}
+#para2{
+    color: beige;
+}
+#why{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 23px;
+    color: aquamarine;
+}
+#answhy{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: darkturquoise;
+}
+#acd{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 24px;
+    color: antiquewhite;
+    text-decoration: underline;
+}
+#acdpg{
+    font-size: 19px;
+    color: blanchedalmond;
+}
+.c{
+    background-image: url('02.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#ca{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+    color:aquamarine;
+}
+#list{
+    color:crimson;
+}
+.rgbutton{
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 26px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.register-btn:hover {
+    background-color: greenyellow;
+    transform: scale(1.05); /* Slightly enlarges the button on hover */
+}
+.p{
+    background-image: url('plcpic.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#key{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color: aquamarine;
+}
+#of{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color:cyan;
+}
+#ofint{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    color:black;
+}
+#oflist{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    color:darkviolet;
+}
+.plcbutton{
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 26px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.plcbutton:hover {
+    background-color: greenyellow;
+    transform: scale(1.05); /* Slightly enlarges the button on hover */
+}
+.A{
+    background-image: url('alupic.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#al1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color:blue;
+}
+#al2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color:blue;
+}
+#al3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color:blue;
+}
+#al4{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    color:blue;
+}
+#h{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    color:gold;
+    text-align: center;
+}
